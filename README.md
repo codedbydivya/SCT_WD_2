@@ -24,7 +24,7 @@ The application allows users to accurately measure time intervals with start, pa
 ---
 
 ## 🌐 Live Demo
-https://codedbydivya.github.io/SCT_WD_2/
+https://divya-jaiswal.github.io/SCT_WD_2/
 
 ---
 
@@ -43,5 +43,5 @@ This project demonstrates my understanding of JavaScript timing functions, DOM m
 
 ## 👩‍💻 Developed By
 **Divya Jaiswal**  
-GitHub: https://github.com/codedbydivya  
+GitHub: https://github.com/divya-jaiswal  
 Intern at SkillCraft Technology
